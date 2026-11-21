@@ -10,16 +10,12 @@ export const FAQSection: React.FC = () => {
   };
 
   return (
-    <section id="faq" className="py-24 bg-dark-900/40 relative overflow-hidden border-t border-sand-300/10">
-      
-      {/* Background ambient lighting in 10% Accent */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-accent/10 rounded-full blur-[140px] pointer-events-none" />
-
+    <section id="faq" className="py-24 bg-dark-900/40 relative overflow-hidden border-t border-ocean/60">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
         <div className="text-center mb-14">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900/60 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
             <HelpCircle className="w-3.5 h-3.5" />
             Frequently Asked Questions
           </div>
@@ -38,7 +34,7 @@ export const FAQSection: React.FC = () => {
             return (
               <div
                 key={index}
-                className="glass-panel rounded-2xl border border-sand-300/10 overflow-hidden transition-all duration-200"
+                className="glass-panel rounded-2xl border border-ocean overflow-hidden transition-all duration-200"
               >
                 <button
                   onClick={() => toggle(index)}
@@ -47,15 +43,15 @@ export const FAQSection: React.FC = () => {
                   <span className="font-display font-semibold text-base sm:text-lg">
                     {faq.q}
                   </span>
-                  <div className={`w-8 h-8 rounded-full bg-dark-950/60 border border-sand-300/15 flex items-center justify-center shrink-0 transition-transform duration-300 ${
-                    isOpen ? 'rotate-180 bg-accent/20 text-accent border-accent/40' : 'text-sand-400'
+                  <div className={`w-8 h-8 rounded-full bg-dark-950 border border-ocean flex items-center justify-center shrink-0 transition-transform duration-300 ${
+                    isOpen ? 'rotate-180 bg-accent text-dark-950 font-bold border-accent' : 'text-sand-400'
                   }`}>
                     <ChevronDown className="w-4 h-4" />
                   </div>
                 </button>
 
                 {isOpen && (
-                  <div className="px-6 pb-6 pt-1 text-sand-300 font-sans text-sm sm:text-base leading-relaxed border-t border-sand-300/10 animate-in fade-in duration-200">
+                  <div className="px-6 pb-6 pt-1 text-sand-300 font-sans text-sm sm:text-base leading-relaxed border-t border-ocean/60 animate-in fade-in duration-200">
                     {faq.a}
                   </div>
                 )}

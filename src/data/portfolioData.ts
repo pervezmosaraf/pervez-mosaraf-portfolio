@@ -542,14 +542,14 @@ export const BEFORE_AFTER_DATA: BeforeAfterPair[] = [
 ];
 
 export const EDITING_TOOLKIT = [
-  { name: "Adobe Premiere Pro", category: "NLE / Editing", icon: "Pr", color: "from-purple-600 to-indigo-700" },
-  { name: "After Effects", category: "VFX & Motion", icon: "Ae", color: "from-indigo-600 to-purple-800" },
-  { name: "DaVinci Resolve", category: "Color Grading", icon: "Dr", color: "from-rose-500 to-red-700" },
-  { name: "Runway Gen-3", category: "Generative AI", icon: "Rw", color: "from-cyan-500 to-blue-600" },
-  { name: "Midjourney v6", category: "AI Visuals", icon: "Mj", color: "from-emerald-500 to-teal-700" },
-  { name: "CapCut Pro", category: "Viral Subtitles", icon: "Cc", color: "from-slate-700 to-slate-900" },
-  { name: "Adobe Illustrator", category: "Vector Assets", icon: "Ai", color: "from-amber-600 to-orange-700" },
-  { name: "Adobe Audition", category: "Sound Design", icon: "Au", color: "from-emerald-600 to-green-700" },
+  { name: "Adobe Premiere Pro", category: "NLE / Editing", icon: "Pr", color: "bg-ocean" },
+  { name: "After Effects", category: "VFX & Motion", icon: "Ae", color: "bg-ocean" },
+  { name: "DaVinci Resolve", category: "Color Grading", icon: "Dr", color: "bg-ocean" },
+  { name: "Runway Gen-3", category: "Generative AI", icon: "Rw", color: "bg-accent" },
+  { name: "Midjourney v6", category: "AI Visuals", icon: "Mj", color: "bg-accent" },
+  { name: "CapCut Pro", category: "Viral Subtitles", icon: "Cc", color: "bg-ocean" },
+  { name: "Adobe Illustrator", category: "Vector Assets", icon: "Ai", color: "bg-ocean" },
+  { name: "Adobe Audition", category: "Sound Design", icon: "Au", color: "bg-ocean" },
 ];
 
 export const WORKFLOW_STEPS = [

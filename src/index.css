@@ -5,7 +5,7 @@
 @layer base {
   body {
     @apply bg-dark-950 text-sand-300 overflow-x-hidden font-sans;
-    background-color: #100714;
+    background-color: #101D2B;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -17,52 +17,52 @@
   }
 }
 
-/* Custom scrollbar matching solid 60-30-10 palette */
+/* Custom scrollbar matching 60% #101D2B, 30% #244F78, 10% #55D0EC */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #100714;
+  background: #101D2B;
 }
 ::-webkit-scrollbar-thumb {
-  background: #2d1738;
+  background: #244F78;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #f58517;
+  background: #55D0EC;
 }
 
-/* Solid Panel & Card surfaces (60% #100714 & 30% #d9d0c9 borders) */
+/* Solid Panel & Card surfaces (60% Midnight Navy #101D2B & 30% Ocean Blue #244F78 borders) */
 .glass-panel {
-  background-color: #1a0d21;
-  border: 1px solid rgba(217, 208, 201, 0.15);
+  background-color: #152638;
+  border: 1px solid rgba(36, 79, 120, 0.6);
 }
 
 .glass-card {
-  background-color: #1a0d21;
-  border: 1px solid rgba(217, 208, 201, 0.15);
+  background-color: #152638;
+  border: 1px solid rgba(36, 79, 120, 0.6);
   transition: all 0.25s ease-in-out;
 }
 
 .glass-card:hover {
-  border-color: #f58517;
+  border-color: #55D0EC;
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
-/* Studio timeline grid with solid subtle sandstone lines */
+/* Studio timeline grid with subtle Ocean Blue lines */
 .studio-grid {
   background-size: 44px 44px;
   background-image: 
-    linear-gradient(to right, rgba(217, 208, 201, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(217, 208, 201, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(36, 79, 120, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 79, 120, 0.15) 1px, transparent 1px);
 }
 
 /* Solid Accent Texts - NO GRADIENTS */
 .text-gradient-brand,
 .text-gradient-accent,
 .text-gradient-cyan {
-  color: #f58517;
+  color: #55D0EC;
 }
 
 /* Solid Brand Buttons - NO GRADIENTS */
@@ -71,5 +71,5 @@
 }
 
 .btn-secondary {
-  @apply px-6 py-3 rounded-full font-display font-semibold text-xs uppercase tracking-wider text-sand-300 bg-dark-900 border border-sand-300/30 hover:border-accent hover:text-white transition-all active:scale-[0.98];
+  @apply px-6 py-3 rounded-full font-display font-semibold text-xs uppercase tracking-wider text-sand-300 bg-dark-900 border border-ocean hover:border-accent hover:text-white transition-all active:scale-[0.98];
 }

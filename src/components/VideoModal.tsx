@@ -46,12 +46,12 @@ export const VideoModal: React.FC<VideoModalProps> = ({ project, onClose }) => {
       <div 
         className={`relative z-10 w-full ${
           isVertical ? 'max-w-4xl' : 'max-w-5xl'
-        } bg-dark-900 border border-sand-300/15 rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 my-auto`}
+        } bg-dark-900 border border-ocean rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 my-auto`}
       >
         {/* Top bar */}
-        <div className="flex items-center justify-between px-5 py-4 border-b border-sand-300/10 bg-dark-950/80">
+        <div className="flex items-center justify-between px-5 py-4 border-b border-ocean/60 bg-dark-950">
           <div className="flex items-center gap-2.5">
-            <span className="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider font-sans bg-accent/15 text-accent border border-accent/30">
+            <span className="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider font-sans bg-dark-950 text-accent border border-ocean">
               {isVertical ? '9:16 Vertical Reel' : '16:9 Long-Form / Motion'}
             </span>
             <span className="text-xs text-sand-500 hidden sm:inline">•</span>
@@ -92,9 +92,9 @@ export const VideoModal: React.FC<VideoModalProps> = ({ project, onClose }) => {
           {/* Video Container */}
           <div className={`${isVertical ? 'md:col-span-5 flex justify-center' : 'w-full'}`}>
             <div 
-              className={`relative bg-black rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl border border-sand-300/15 ${
+              className={`relative bg-black rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl border border-ocean ${
                 isVertical 
-                  ? 'w-[280px] sm:w-[320px] aspect-[9/16] ring-4 ring-sand-300/5' 
+                  ? 'w-[280px] sm:w-[320px] aspect-[9/16] ring-4 ring-ocean/30' 
                   : 'w-full aspect-video'
               }`}
             >
@@ -137,14 +137,14 @@ export const VideoModal: React.FC<VideoModalProps> = ({ project, onClose }) => {
                 {project.title}
               </h2>
 
-              {/* Description in Inter with Sandstone (#d9d0c9) */}
+              {/* Description in Inter & Sand */}
               <p className="text-sand-300 font-sans text-sm leading-relaxed mb-5">
                 {project.description}
               </p>
 
               {/* Performance Metrics */}
               {project.metrics && (
-                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 p-3.5 rounded-xl bg-dark-950/80 border border-sand-300/10 mb-5 font-sans">
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 p-3.5 rounded-xl bg-dark-950 border border-ocean/60 mb-5 font-sans">
                   {project.metrics.views && (
                     <div>
                       <div className="text-[11px] text-sand-400 flex items-center gap-1 font-sans">
@@ -187,7 +187,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({ project, onClose }) => {
                   {project.softwareUsed.map((tool) => (
                     <span
                       key={tool}
-                      className="px-2.5 py-1 rounded-md bg-dark-950/60 border border-sand-300/10 text-xs font-medium text-sand-300 font-sans"
+                      className="px-2.5 py-1 rounded-md bg-dark-950 border border-ocean/60 text-xs font-medium text-sand-300 font-sans"
                     >
                       {tool}
                     </span>
@@ -197,7 +197,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({ project, onClose }) => {
             </div>
 
             {/* Bottom Actions */}
-            <div className="pt-4 border-t border-sand-300/10 flex flex-wrap items-center justify-between gap-3 font-sans">
+            <div className="pt-4 border-t border-ocean/60 flex flex-wrap items-center justify-between gap-3 font-sans">
               <div className="text-xs text-sand-400 font-sans">
                 Want a similar video for your brand or channel?
               </div>

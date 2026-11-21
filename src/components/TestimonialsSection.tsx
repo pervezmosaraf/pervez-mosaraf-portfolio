@@ -5,15 +5,11 @@ import { MessageSquare, Star, TrendingUp } from 'lucide-react';
 export const TestimonialsSection: React.FC = () => {
   return (
     <section id="testimonials" className="py-24 relative overflow-hidden bg-dark-900/30">
-      
-      {/* Ambient background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-accent/10 rounded-full blur-[150px] pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900/60 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
             <MessageSquare className="w-3.5 h-3.5" />
             Social Proof
           </div>
@@ -30,12 +26,12 @@ export const TestimonialsSection: React.FC = () => {
           {TESTIMONIALS.map((t) => (
             <div
               key={t.id}
-              className="glass-card rounded-2xl sm:rounded-3xl p-7 sm:p-8 border border-sand-300/10 flex flex-col justify-between hover:border-accent/45 transition-all duration-300 group"
+              className="glass-card rounded-2xl sm:rounded-3xl p-7 sm:p-8 border border-ocean flex flex-col justify-between hover:border-accent transition-all duration-300 group"
             >
               <div>
                 {/* Metric Badge */}
                 {t.metricBadge && (
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-bold mb-5 font-sans">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-950 border border-ocean text-accent text-xs font-bold mb-5 font-sans">
                     <TrendingUp className="w-3.5 h-3.5" />
                     {t.metricBadge}
                   </div>
@@ -48,18 +44,18 @@ export const TestimonialsSection: React.FC = () => {
                   ))}
                 </div>
 
-                {/* Quote Content in Inter & Sandstone (#d9d0c9) */}
+                {/* Quote Content in Inter & Sand */}
                 <p className="font-sans text-sand-300 text-sm sm:text-base leading-relaxed italic mb-6">
                   "{t.content}"
                 </p>
               </div>
 
               {/* Creator Info */}
-              <div className="flex items-center gap-3.5 pt-4 border-t border-sand-300/10">
+              <div className="flex items-center gap-3.5 pt-4 border-t border-ocean/60">
                 <img
                   src={t.avatarUrl}
                   alt={t.name}
-                  className="w-12 h-12 rounded-full object-cover border-2 border-accent/40"
+                  className="w-12 h-12 rounded-full object-cover border-2 border-ocean group-hover:border-accent transition-colors"
                 />
                 <div>
                   <h4 className="font-display font-bold text-sm text-white">

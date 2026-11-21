@@ -31,7 +31,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenShowreel }) => {
     <header 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
-          ? 'bg-dark-950/90 backdrop-blur-md border-b border-sand-300/10 py-3 shadow-2xl' 
+          ? 'bg-dark-950/95 backdrop-blur-md border-b border-ocean/50 py-3 shadow-2xl' 
           : 'bg-transparent py-5'
       }`}
     >
@@ -40,7 +40,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenShowreel }) => {
           
           {/* Logo & Availability */}
           <a href="#" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-dark-900 border border-sand-300/15 p-1 flex items-center justify-center shadow-lg group-hover:border-accent/50 transition-all">
+            <div className="w-10 h-10 rounded-xl bg-dark-900 border border-ocean/60 p-1 flex items-center justify-center shadow-lg group-hover:border-accent transition-all">
               <img 
                 src="/logo.png" 
                 alt="Pervez Mosaraf Logo" 
@@ -75,7 +75,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenShowreel }) => {
           <div className="hidden sm:flex items-center gap-3">
             <button
               onClick={onOpenShowreel}
-              className="px-4 py-2 text-xs font-display font-semibold uppercase tracking-wider text-sand-200 hover:text-white glass-panel rounded-full border border-sand-300/15 hover:border-accent/40 transition-all flex items-center gap-1.5 cursor-pointer"
+              className="px-4 py-2 text-xs font-display font-semibold uppercase tracking-wider text-sand-200 hover:text-white glass-panel rounded-full border border-ocean hover:border-accent transition-all flex items-center gap-1.5 cursor-pointer"
             >
               <Sparkles className="w-3.5 h-3.5 text-accent" />
               Watch Reel
@@ -102,7 +102,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenShowreel }) => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden glass-panel border-b border-sand-300/10 px-6 py-6 mt-3 space-y-4 animate-in slide-in-from-top duration-200">
+        <div className="md:hidden glass-panel border-b border-ocean/60 px-6 py-6 mt-3 space-y-4 animate-in slide-in-from-top duration-200">
           <div className="flex flex-col space-y-3 font-sans">
             {navLinks.map((link) => (
               <a
@@ -116,13 +116,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenShowreel }) => {
             ))}
           </div>
 
-          <div className="pt-4 border-t border-sand-300/10 flex flex-col gap-3">
+          <div className="pt-4 border-t border-ocean/60 flex flex-col gap-3">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
                 onOpenShowreel();
               }}
-              className="w-full py-2.5 px-4 text-xs font-display font-semibold uppercase tracking-wider text-center text-sand-200 glass-panel rounded-full border border-sand-300/15 flex items-center justify-center gap-2"
+              className="w-full py-2.5 px-4 text-xs font-display font-semibold uppercase tracking-wider text-center text-sand-200 glass-panel rounded-full border border-ocean hover:border-accent flex items-center justify-center gap-2"
             >
               <Sparkles className="w-4 h-4 text-accent" />
               Watch Showreel

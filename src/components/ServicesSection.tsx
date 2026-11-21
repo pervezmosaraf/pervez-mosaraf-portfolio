@@ -67,16 +67,12 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
 
   return (
     <section id="services" className="py-24 relative overflow-hidden bg-dark-950">
-      
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-accent/10 rounded-full blur-[150px] pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header (matching reference design) */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-sand-300/10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-ocean/60">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900/60 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-wider mb-4">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
               What I Do
             </div>
             <h2 className="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight">
@@ -101,15 +97,15 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
           {services.map((service) => (
             <div
               key={service.id}
-              className="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-7 border border-sand-300/10 hover:border-accent/45 transition-all flex flex-col justify-between group"
+              className="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-7 border border-ocean hover:border-accent transition-all flex flex-col justify-between group"
             >
               <div>
                 {/* Icon & Tag */}
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-2xl bg-dark-950/60 border border-sand-300/15 flex items-center justify-center group-hover:scale-110 group-hover:border-accent/40 transition-all">
+                  <div className="w-12 h-12 rounded-2xl bg-dark-950 border border-ocean flex items-center justify-center group-hover:scale-110 group-hover:border-accent transition-all">
                     {service.icon}
                   </div>
-                  <span className="px-2.5 py-1 rounded-full bg-dark-950/60 text-[10px] font-mono text-sand-400 border border-sand-300/10">
+                  <span className="px-2.5 py-1 rounded-full bg-dark-950 text-[10px] font-mono text-sand-400 border border-ocean/60">
                     {service.tag}
                   </span>
                 </div>
@@ -122,13 +118,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                   {service.title}
                 </h3>
 
-                {/* Description in Sandstone (#d9d0c9) */}
+                {/* Description in Sand */}
                 <p className="font-sans text-xs sm:text-sm text-sand-300 leading-relaxed mb-6">
                   {service.description}
                 </p>
 
                 {/* Features List */}
-                <ul className="space-y-2.5 mb-6 pt-4 border-t border-sand-300/10">
+                <ul className="space-y-2.5 mb-6 pt-4 border-t border-ocean/60">
                   {service.features.map((feat, i) => (
                     <li key={i} className="flex items-start gap-2 text-xs text-sand-300 font-sans">
                       <CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" />
@@ -142,7 +138,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               <a
                 href="#contact"
                 onClick={() => onSelectService && onSelectService(service.title)}
-                className="w-full py-2.5 px-4 rounded-xl glass-panel text-xs font-display font-semibold text-center text-sand-200 hover:text-white hover:border-accent/40 hover:bg-white/5 transition-all flex items-center justify-center gap-1.5 group/btn"
+                className="w-full py-2.5 px-4 rounded-xl glass-panel text-xs font-display font-semibold text-center text-sand-200 hover:text-white border border-ocean hover:border-accent hover:bg-white/5 transition-all flex items-center justify-center gap-1.5 group/btn"
               >
                 Inquire For This Service
                 <ArrowRight className="w-3.5 h-3.5 text-accent group-hover/btn:translate-x-1 transition-transform" />

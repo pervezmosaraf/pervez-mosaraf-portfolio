@@ -56,15 +56,11 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
 
   return (
     <section id="portfolio" className="py-24 relative overflow-hidden bg-dark-950">
-      
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-accent/10 rounded-full blur-[160px] pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header (matching reference design flow) */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" />
             Curated Portfolio
           </div>
@@ -87,7 +83,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-display font-semibold transition-all duration-200 cursor-pointer ${
                   isActive
                     ? 'bg-accent text-dark-950 shadow-md scale-105 font-bold'
-                    : 'bg-dark-900 text-sand-300 border border-sand-300/20 hover:text-white hover:border-accent'
+                    : 'bg-dark-900 text-sand-300 border border-ocean hover:text-white hover:border-accent'
                 }`}
               >
                 <span>{tab.icon}</span>
@@ -130,7 +126,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
           <div className="space-y-16">
             {horizontalProjects.length > 0 && (
               <div>
-                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-sand-300/10">
+                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-ocean/60">
                   <Film className="w-5 h-5 text-accent" />
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white">
                     Widescreen Motion Graphics & SaaS Explainers (16:9)
@@ -150,7 +146,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
 
             {verticalProjects.length > 0 && (
               <div>
-                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-sand-300/10">
+                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-ocean/60">
                   <Smartphone className="w-5 h-5 text-accent-light" />
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white">
                     Vertical Animation & SaaS Explainer Shorts (9:16)
@@ -173,7 +169,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
           <div className="space-y-16">
             {horizontalProjects.length > 0 && (
               <div>
-                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-sand-300/10">
+                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-ocean/60">
                   <Film className="w-5 h-5 text-accent" />
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white">
                     Generative AI Video Productions (16:9)
@@ -193,7 +189,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
 
             {verticalProjects.length > 0 && (
               <div>
-                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-sand-300/10">
+                <div className="flex items-center gap-2.5 mb-6 pb-3 border-b border-ocean/60">
                   <Smartphone className="w-5 h-5 text-accent-light" />
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white">
                     Vertical AI Video Visuals (9:16)
@@ -217,7 +213,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
             
             {/* Long-Form & Motion Graphics Section */}
             <div>
-              <div className="flex items-center justify-between mb-6 pb-3 border-b border-sand-300/10">
+              <div className="flex items-center justify-between mb-6 pb-3 border-b border-ocean/60">
                 <div className="flex items-center gap-2.5">
                   <Film className="w-5 h-5 text-accent" />
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white">
@@ -245,7 +241,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
 
             {/* Short-Form Viral Reels & AI Visuals Section */}
             <div>
-              <div className="flex items-center justify-between mb-6 pb-3 border-b border-sand-300/10">
+              <div className="flex items-center justify-between mb-6 pb-3 border-b border-ocean/60">
                 <div className="flex items-center gap-2.5">
                   <Smartphone className="w-5 h-5 text-accent-light" />
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white">

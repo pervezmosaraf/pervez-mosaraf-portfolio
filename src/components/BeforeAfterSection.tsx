@@ -28,16 +28,12 @@ export const BeforeAfterSection: React.FC = () => {
   };
 
   return (
-    <section id="before-after" className="py-24 bg-dark-900/60 border-y border-sand-300/10 relative overflow-hidden">
-      
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-accent/10 rounded-full blur-[140px] pointer-events-none" />
-
+    <section id="before-after" className="py-24 bg-dark-900/60 border-y border-ocean/60 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900/60 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" />
             The Edit Magic
           </div>
@@ -57,7 +53,7 @@ export const BeforeAfterSection: React.FC = () => {
                 className={`px-4 py-2 rounded-full text-xs font-display font-semibold transition-all cursor-pointer ${
                   activePairIndex === idx
                     ? 'bg-accent text-dark-950 font-bold shadow-md'
-                    : 'glass-panel text-sand-300 hover:text-white hover:border-accent'
+                    : 'glass-panel text-sand-300 border border-ocean hover:text-white hover:border-accent'
                 }`}
               >
                 Comparison #{idx + 1}: {pair.title.split(' ')[0]}
@@ -75,7 +71,7 @@ export const BeforeAfterSection: React.FC = () => {
             onMouseLeave={() => setIsDragging(false)}
             onMouseMove={handleMouseMove}
             onTouchMove={handleTouchMove}
-            className="relative aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-sand-300/15 select-none cursor-ew-resize bg-black"
+            className="relative aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-ocean select-none cursor-ew-resize bg-black"
           >
             {/* Edited / Master Image (Full background) */}
             <img
@@ -99,7 +95,7 @@ export const BeforeAfterSection: React.FC = () => {
               />
               {/* Raw Label */}
               <div className="absolute top-4 left-4 z-20">
-                <span className="px-3 py-1 rounded-md bg-dark-950/85 backdrop-blur-md text-xs font-bold text-sand-300 border border-sand-300/15 uppercase tracking-wider font-mono">
+                <span className="px-3 py-1 rounded-md bg-dark-950 text-xs font-bold text-sand-300 border border-ocean/60 uppercase tracking-wider font-mono">
                   Raw Flat Footage
                 </span>
               </div>
@@ -117,7 +113,7 @@ export const BeforeAfterSection: React.FC = () => {
               className="absolute inset-y-0 z-30 pointer-events-none"
               style={{ left: `${sliderPosition}%` }}
             >
-              <div className="absolute inset-y-0 -translate-x-1/2 w-0.5 bg-accent shadow-[0_0_15px_rgba(245,133,23,0.8)]" />
+              <div className="absolute inset-y-0 -translate-x-1/2 w-0.5 bg-accent" />
               <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-dark-950 border-2 border-accent shadow-xl flex items-center justify-center text-accent pointer-events-auto">
                 <Sliders className="w-4 h-4 rotate-90" />
               </div>
@@ -125,14 +121,14 @@ export const BeforeAfterSection: React.FC = () => {
 
             {/* Instruction tooltip at bottom */}
             <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 pointer-events-none">
-              <span className="px-4 py-1.5 rounded-full bg-dark-950/85 backdrop-blur-md text-xs font-sans font-medium text-sand-300 border border-sand-300/15">
+              <span className="px-4 py-1.5 rounded-full bg-dark-950 text-xs font-sans font-medium text-sand-300 border border-ocean/60">
                 Drag slider left / right to compare
               </span>
             </div>
           </div>
 
           {/* Details Bar below comparison */}
-          <div className="glass-panel rounded-2xl p-6 mt-6 border border-sand-300/15 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div className="glass-panel rounded-2xl p-6 mt-6 border border-ocean flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div>
               <h3 className="text-white font-display font-bold text-lg">
                 {currentPair.title}

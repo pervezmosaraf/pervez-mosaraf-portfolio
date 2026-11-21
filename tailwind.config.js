@@ -8,47 +8,56 @@ export default {
   theme: {
     extend: {
       colors: {
-        // 60% Dominant Base Color (#100714 & solid deep obsidian tones)
+        // 60% Dominant Base Color — Midnight Navy #101D2B
         dark: {
-          950: '#100714', // Exact 60% Dominant Canvas
-          900: '#1a0d21', // Main Card & Surface
-          850: '#23122c', // Elevated Surface
-          800: '#2d1738', // Borders & Active Panels
-          750: '#381c46',
-          700: '#432254',
-          600: '#572c6d',
+          950: '#101D2B', // Exact 60% Midnight Navy Canvas
+          900: '#152638', // Main Card & Elevated Surface
+          850: '#1A2F45', // Elevated Panels & Toolbars
+          800: '#244F78', // 30% Ocean Blue Border/Panel
+          750: '#2C5E8F',
+          700: '#356EA5',
+          600: '#4A87C4',
         },
-        // 30% Secondary Neutral Color (#d9d0c9 & warm sandstone tones)
+        // 30% Secondary Supporting Color — Ocean Blue #244F78
+        ocean: {
+          DEFAULT: '#244F78', // Exact 30% Ocean Blue
+          light: '#356EA5',
+          hover: '#2D6294',
+          dark: '#1A3A59',
+          border: '#244F78',
+        },
+        // 30% Supporting Typography Neutral Scale (Crisp high-contrast ice blues)
         sand: {
-          50: '#faf8f6',
-          100: '#f5efe8',
-          200: '#e8dfd7',
-          300: '#d9d0c9', // Exact 30% Secondary Neutral
-          400: '#c2b6ac',
-          500: '#a7988c',
-          600: '#8c7d71',
-          700: '#6d6055',
-          800: '#4e443c',
+          50: '#F4FAFE',
+          100: '#E7F3FB',
+          200: '#DDF0FA',
+          300: '#D2E7F5', // Crisp readable body text on Midnight Navy
+          400: '#8CAFCB', // Soft muted blue-gray for labels
+          500: '#6388A6',
+          600: '#476985',
+          700: '#324E66',
+          800: '#1F3447',
         },
-        // 10% Accent Solid Color (#f58517 & solid vivid orange)
+        // 10% Accent Solid Color — Neon Cyan #55D0EC
         accent: {
-          DEFAULT: '#f58517', // Exact 10% Accent
-          hover: '#e0750e',
-          light: '#f79a3b',
-          dark: '#d66f0d',
-          subtle: 'rgba(245, 133, 23, 0.15)',
+          DEFAULT: '#55D0EC', // Exact 10% Neon Cyan
+          hover: '#3ec4e2',
+          light: '#7fe0f3',
+          dark: '#22b6d8',
+          subtle: 'rgba(85, 208, 236, 0.15)',
         },
         // Brand aliases for solid tokens
         brand: {
-          DEFAULT: '#f58517',
-          orange: '#f58517',
-          hover: '#e0750e',
-          sand: '#d9d0c9',
-          dark: '#100714',
-          cyan: '#f58517',
-          blue: '#f58517',
-          light: '#d9d0c9',
-          accent: '#f58517',
+          DEFAULT: '#55D0EC',
+          navy: '#101D2B',
+          ocean: '#244F78',
+          cyan: '#55D0EC',
+          hover: '#3ec4e2',
+          sand: '#D2E7F5',
+          dark: '#101D2B',
+          blue: '#244F78',
+          light: '#D2E7F5',
+          accent: '#55D0EC',
         }
       },
       fontFamily: {

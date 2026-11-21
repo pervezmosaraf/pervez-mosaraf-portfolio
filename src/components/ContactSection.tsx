@@ -43,15 +43,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
 
   return (
     <section id="contact" className="py-24 relative overflow-hidden bg-dark-950">
-      
-      {/* Background ambient lighting in 10% Accent */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-accent/10 rounded-full blur-[160px] pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900/60 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" />
             Let's Collaborate
           </div>
@@ -81,7 +77,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                 href={PERSONAL_INFO.socials.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 rounded-2xl glass-card border border-sand-300/10 hover:border-emerald-500/40 group transition-all"
+                className="flex items-center justify-between p-4 rounded-2xl glass-card border border-ocean hover:border-accent group transition-all"
               >
                 <div className="flex items-center gap-3.5">
                   <div className="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center border border-emerald-500/20 group-hover:scale-110 transition-transform">
@@ -102,10 +98,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
               {/* Email Direct */}
               <a
                 href={`mailto:${PERSONAL_INFO.socials.email}`}
-                className="flex items-center justify-between p-4 rounded-2xl glass-card border border-sand-300/10 hover:border-accent/40 group transition-all"
+                className="flex items-center justify-between p-4 rounded-2xl glass-card border border-ocean hover:border-accent group transition-all"
               >
                 <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-accent/10 text-accent flex items-center justify-center border border-accent/20 group-hover:scale-110 transition-transform">
+                  <div className="w-12 h-12 rounded-xl bg-dark-950 text-accent flex items-center justify-center border border-ocean group-hover:scale-110 transition-transform">
                     <Mail className="w-6 h-6" />
                   </div>
                   <div>
@@ -125,10 +121,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                 href={PERSONAL_INFO.socials.calendly}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 rounded-2xl glass-card border border-sand-300/10 hover:border-accent/40 group transition-all"
+                className="flex items-center justify-between p-4 rounded-2xl glass-card border border-ocean hover:border-accent group transition-all"
               >
                 <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-accent-dark/15 text-accent flex items-center justify-center border border-accent/20 group-hover:scale-110 transition-transform">
+                  <div className="w-12 h-12 rounded-xl bg-dark-950 text-accent flex items-center justify-center border border-ocean group-hover:scale-110 transition-transform">
                     <Calendar className="w-6 h-6" />
                   </div>
                   <div>
@@ -145,7 +141,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
             </div>
 
             {/* Availability Box */}
-            <div className="p-5 rounded-2xl glass-panel border border-accent/25 mt-6">
+            <div className="p-5 rounded-2xl glass-panel border border-ocean mt-6">
               <div className="flex items-center gap-2 mb-1.5 font-sans">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
                 <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
@@ -160,7 +156,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
 
           {/* Right Column: Project Inquiry Form */}
           <div className="lg:col-span-7">
-            <div className="glass-panel rounded-3xl p-6 sm:p-9 border border-sand-300/15">
+            <div className="glass-panel rounded-3xl p-6 sm:p-9 border border-ocean">
               {submitted ? (
                 <div className="py-12 text-center space-y-4 animate-in zoom-in-95 duration-300">
                   <div className="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto border border-emerald-500/40">
@@ -192,7 +188,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         placeholder="e.g. Sarah Connor"
-                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-sand-300/15 text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-ocean text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors"
                       />
                     </div>
                     <div>
@@ -205,7 +201,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="sarah@channel.com"
-                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-sand-300/15 text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-ocean text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors"
                       />
                     </div>
                   </div>
@@ -219,7 +215,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                       value={formData.channelLink}
                       onChange={(e) => setFormData({ ...formData, channelLink: e.target.value })}
                       placeholder="youtube.com/@yourchannel or @instagram"
-                      className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-sand-300/15 text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors"
+                      className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-ocean text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors"
                     />
                   </div>
 
@@ -231,7 +227,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                       <select
                         value={formData.projectType}
                         onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-sand-300/15 text-white text-sm focus:outline-none focus:border-accent transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-ocean text-white text-sm focus:outline-none focus:border-accent transition-colors"
                       >
                         <option value="Video Editing">YouTube & Long-Form Editing (16:9)</option>
                         <option value="Shorts & Reels">Viral Shorts & Reels (9:16)</option>
@@ -249,7 +245,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                       <select
                         value={formData.budget}
                         onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-sand-300/15 text-white text-sm focus:outline-none focus:border-accent transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-ocean text-white text-sm focus:outline-none focus:border-accent transition-colors"
                       >
                         <option value="Under $500">Under $500</option>
                         <option value="$500 - $1,500">$500 - $1,500</option>
@@ -269,7 +265,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialPackage }
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       placeholder="Tell me about your video idea, reference videos you like, deadline, and link to raw footage (Google Drive, Dropbox, Frame.io)..."
-                      className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-sand-300/15 text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors resize-none"
+                      className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-ocean text-white placeholder-sand-500 text-sm focus:outline-none focus:border-accent transition-colors resize-none"
                     />
                   </div>
 

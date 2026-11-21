@@ -12,17 +12,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
   return (
     <section className="relative min-h-[96vh] flex flex-col items-center justify-center pt-28 pb-16 overflow-hidden studio-grid">
       
-      {/* Reference Design: Atmospheric Brand Orbital Glow Rings */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] sm:w-[950px] h-[700px] sm:h-[950px] brand-orbit-glow pointer-events-none -z-10" />
-      
-      {/* Decorative elliptical orbital rings matching reference screenshot */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] sm:w-[750px] h-[320px] sm:h-[420px] rounded-full border border-accent/20 pointer-events-none -z-10 transform -rotate-6" />
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] sm:w-[950px] h-[400px] sm:h-[520px] rounded-full border border-sand-300/10 pointer-events-none -z-10 transform rotate-3" />
+      {/* Structural clean circular orbital rings in Ocean Blue #244F78 & Neon Cyan #55D0EC */}
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] sm:w-[750px] h-[320px] sm:h-[420px] rounded-full border border-accent/25 pointer-events-none -z-10 transform -rotate-6" />
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] sm:w-[950px] h-[400px] sm:h-[520px] rounded-full border border-ocean/50 pointer-events-none -z-10 transform rotate-3" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 w-full">
         
         {/* Availability Pill */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-accent/30 text-xs font-semibold text-sand-200 mb-6 shadow-lg shadow-accent/10">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-ocean text-xs font-semibold text-sand-200 mb-6">
           <span className="flex h-2 w-2 relative">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
@@ -38,12 +35,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
           That <span className="text-accent">Inspire Audiences</span>
         </h1>
 
-        {/* Subtitle in Inter with Sandstone (#d9d0c9) */}
+        {/* Subtitle in Inter & High-Contrast Typography */}
         <p className="font-sans text-sand-300 text-base sm:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed mb-8 font-normal">
           High-retention YouTube video editing, SaaS product motion graphics, and viral 9:16 reels engineered to capture attention in 3 seconds and scale conversions.
         </p>
 
-        {/* Action Buttons & Social Proof Pill (matching reference design layout) */}
+        {/* Action Buttons & Social Proof Pill */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mb-14">
           <a
             href="#portfolio"
@@ -54,7 +51,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
           </a>
 
           {/* Social Proof Badges with Avatars */}
-          <div className="flex items-center gap-3 px-4 py-2.5 rounded-full glass-panel border border-sand-300/15">
+          <div className="flex items-center gap-3 px-4 py-2.5 rounded-full glass-panel border border-ocean">
             <div className="flex -space-x-2.5 overflow-hidden">
               <img className="inline-block h-8 w-8 rounded-full ring-2 ring-dark-950 object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Creator" />
               <img className="inline-block h-8 w-8 rounded-full ring-2 ring-dark-950 object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Creator" />
@@ -71,12 +68,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
           </div>
         </div>
 
-        {/* Hero Video Editor Mockup Window (matching reference design card) */}
+        {/* Hero Video Editor Mockup Window */}
         <div className="max-w-4xl mx-auto mb-14 relative group">
-          <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-sand-300/15 bg-dark-900 shadow-2xl group-hover:border-accent/40 transition-all duration-300">
+          <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-ocean bg-dark-900 shadow-2xl group-hover:border-accent transition-all duration-300">
             
             {/* Top Editor Toolbar */}
-            <div className="flex items-center justify-between px-4 py-2.5 bg-dark-950/80 border-b border-sand-300/10 text-xs text-sand-400">
+            <div className="flex items-center justify-between px-4 py-2.5 bg-dark-950 border-b border-ocean/60 text-xs text-sand-400">
               <div className="flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-red-500 inline-block" />
                 <span className="w-3 h-3 rounded-full bg-accent inline-block" />
@@ -86,7 +83,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
                 </span>
               </div>
               <div className="flex items-center gap-3">
-                <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-accent/20 text-accent border border-accent/30 font-semibold">
+                <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-accent text-dark-950 font-bold uppercase tracking-wider">
                   4K 60FPS
                 </span>
                 <span className="font-mono text-[11px] text-sand-400">00:01:45:12</span>
@@ -115,7 +112,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
                   className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-700 brightness-[0.8] group-hover:brightness-[0.95]"
                 />
                 
-                {/* Center Solid Play Button in 10% Accent (#f58517) */}
+                {/* Center Solid Play Button in 10% Accent (#55D0EC) */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-18 h-18 sm:w-20 sm:h-20 rounded-full bg-accent hover:bg-accent-hover text-dark-950 flex items-center justify-center shadow-2xl group-hover:scale-110 active:scale-95 transition-all">
                     <Play className="w-8 h-8 fill-dark-950 text-dark-950 translate-x-[2px]" />
@@ -124,7 +121,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
 
                 {/* Badges on Video Preview */}
                 <div className="absolute top-4 left-4 flex items-center gap-2">
-                  <span className="px-3 py-1 rounded-full bg-dark-950/90 text-xs font-semibold text-accent border border-accent/30 flex items-center gap-1.5 font-sans">
+                  <span className="px-3 py-1 rounded-full bg-dark-950 text-xs font-semibold text-accent border border-ocean flex items-center gap-1.5 font-sans">
                     <Sparkles className="w-3.5 h-3.5 text-accent" />
                     Featured SaaS Animation
                   </span>
@@ -142,15 +139,15 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
                       Click to play immediately — Clean UI motion graphics, rhythm cuts & sound design
                     </p>
                   </div>
-                  <span className="hidden sm:inline-flex px-3 py-1 rounded-md bg-accent/20 border border-accent/30 text-xs font-semibold text-accent">
+                  <span className="hidden sm:inline-flex px-3 py-1 rounded-md bg-dark-950 border border-ocean text-xs font-semibold text-accent">
                     Watch Reel ▶
                   </span>
                 </div>
               </div>
             )}
 
-            {/* Bottom Timeline Waveform Track (matching reference editor window) */}
-            <div className="bg-dark-950 px-4 py-3 border-t border-sand-300/10 flex items-center justify-between text-xs text-sand-400">
+            {/* Bottom Timeline Waveform Track */}
+            <div className="bg-dark-950 px-4 py-3 border-t border-ocean/60 flex items-center justify-between text-xs text-sand-400">
               <div className="flex items-center gap-2 sm:gap-4 overflow-x-auto">
                 <span className="flex items-center gap-1 text-[11px] text-sand-300 font-sans">
                   <Scissors className="w-3.5 h-3.5 text-accent" /> Visual Cut
@@ -159,7 +156,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
                   <Volume2 className="w-3.5 h-3.5 text-sand-400" /> Multi-Track SFX
                 </span>
                 <span className="flex items-center gap-1 text-[11px] text-sand-300 font-sans">
-                  <Layers className="w-3.5 h-3.5 text-accent-light" /> 3D Motion VFX
+                  <Layers className="w-3.5 h-3.5 text-accent" /> 3D Motion VFX
                 </span>
               </div>
               <button
@@ -174,7 +171,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
         </div>
 
         {/* Platforms & Tools Marquee Strip */}
-        <div className="border-t border-sand-300/10 pt-8 max-w-4xl mx-auto">
+        <div className="border-t border-ocean/60 pt-8 max-w-4xl mx-auto">
           <p className="text-xs uppercase tracking-widest text-sand-400 font-semibold mb-5 font-sans">
             Trusted Production Standards & Software Stack
           </p>
