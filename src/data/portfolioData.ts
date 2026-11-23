@@ -34,7 +34,7 @@ export const PERSONAL_INFO = {
 
 export const PROJECTS: ProjectItem[] = [
   // ==========================================
-  // 0. FEATURED: INTRODUCE SAAS ANIMATION (FIRST ITEM)
+  // 0. FEATURED: INTRODUCE SAAS ANIMATION & PROMOS
   // ==========================================
   {
     id: "saas-intro",
@@ -55,6 +55,28 @@ export const PROJECTS: ProjectItem[] = [
     metrics: {
       views: "Top Showcase",
       retention: "92% Watch Time",
+      subscribersGained: "Conversion Optimized"
+    }
+  },
+  {
+    id: "saas-promo-video",
+    title: "Saas Promo Video",
+    client: "SaaS Product Client",
+    category: "motion",
+    format: "16:9",
+    aspectRatio: "16/9",
+    thumbnailUrl: "https://img.youtube.com/vi/xcdHfZdXATQ/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/xcdHfZdXATQ",
+    videoType: "youtube",
+    duration: "0:30",
+    views: "Featured Showcase",
+    retentionRate: "94%",
+    description: "High-converting SaaS promotional video featuring clean user interface animation, workflow explainers, dynamic typography, and professional sound design.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "Commercial Promo",
+      retention: "94% Watch Time",
       subscribersGained: "Conversion Optimized"
     }
   },

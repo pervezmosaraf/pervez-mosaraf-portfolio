@@ -23,7 +23,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
       id: 'youtube', 
       label: 'Long Form (16:9)', 
       icon: <Film className="w-3.5 h-3.5" />,
-      count: PROJECTS.filter(p => p.category === 'youtube').length 
+      count: PROJECTS.filter(p => p.format === '16:9' || p.category === 'youtube').length 
     },
     { 
       id: 'reels', 
@@ -49,7 +49,9 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
     ? PROJECTS 
     : activeTab === 'reels'
       ? PROJECTS.filter(p => p.format === '9:16' || p.category === 'reels')
-      : PROJECTS.filter(p => p.category === activeTab);
+      : activeTab === 'youtube'
+        ? PROJECTS.filter(p => p.format === '16:9' || p.category === 'youtube')
+        : PROJECTS.filter(p => p.category === activeTab);
 
   const horizontalProjects = filteredProjects.filter(p => p.format === '16:9');
   const verticalProjects = filteredProjects.filter(p => p.format === '9:16');
