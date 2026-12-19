@@ -60,9 +60,9 @@ export const ShortsCard: React.FC<ShortsCardProps> = ({ project, onSelect }) => 
         <div className="absolute top-3 left-3 right-3 flex items-center justify-between pointer-events-none z-10">
           <span className="px-2 py-0.5 rounded-full bg-dark-950 text-[10px] font-bold uppercase tracking-wider text-accent border border-ocean font-sans">
             {project.category === 'motion'
-              ? 'Animation'
+              ? 'Motion'
               : project.category === 'ai'
-                ? 'AI Reel'
+                ? 'AI Video'
                 : project.title.toLowerCase().includes('real estate')
                   ? 'Real Estate'
                   : '9:16 Reel'}

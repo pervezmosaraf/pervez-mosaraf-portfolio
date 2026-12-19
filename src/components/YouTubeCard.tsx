@@ -25,7 +25,11 @@ export const YouTubeCard: React.FC<YouTubeCardProps> = ({ project, onSelect }) =
         {/* Top Floating Badges */}
         <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
           <span className="px-2.5 py-1 rounded-md bg-dark-950 text-[11px] font-semibold text-accent border border-ocean uppercase tracking-wider font-sans">
-            {project.category}
+            {project.category === 'motion'
+              ? 'Motion Graphics'
+              : project.category === 'ai'
+                ? 'AI Video'
+                : 'YouTube'}
           </span>
           {project.duration && (
             <span className="px-2 py-0.5 rounded bg-dark-950 text-[11px] font-mono text-sand-200 border border-ocean/40">
