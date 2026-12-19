@@ -80,10 +80,50 @@ export const PROJECTS: ProjectItem[] = [
       subscribersGained: "Conversion Optimized"
     }
   },
+  {
+    id: "pixivoice-demo-video",
+    title: "Pixivoice Demo Video",
+    client: "Pixivoice",
+    category: "motion",
+    format: "16:9",
+    aspectRatio: "16/9",
+    thumbnailUrl: "https://img.youtube.com/vi/84tmvsYTwEg/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/84tmvsYTwEg",
+    videoType: "youtube",
+    duration: "2:50",
+    views: "Product Demo",
+    description: "Full SaaS product walkthrough for Pixivoice showcasing automated AI voice ordering, call-to-delivery workflow graphics, and clean UI motion design.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "Full Demo (2:50)",
+      subscribersGained: "SaaS Product Walkthrough"
+    }
+  },
 
   // ==========================================
   // 1. RECENT YOUTUBE / LONG-FORM VIDEOS
   // ==========================================
+  {
+    id: "yt-real-estate-pixizen",
+    title: "Real Estate — Pixizen Studio",
+    client: "Pixizen Studio",
+    category: "youtube",
+    format: "16:9",
+    aspectRatio: "16/9",
+    thumbnailUrl: "https://img.youtube.com/vi/JWYjfCkx12I/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/JWYjfCkx12I",
+    videoType: "youtube",
+    duration: "1:00",
+    views: "Property Showcase",
+    description: "Widescreen 16:9 real estate interior walkthrough edit with smooth pacing, clean color grading, and cinematic architectural framing.",
+    softwareUsed: ["Premiere Pro", "After Effects", "DaVinci Resolve"],
+    featured: true,
+    metrics: {
+      views: "Client Deliverable",
+      subscribersGained: "Real Estate 16:9"
+    }
+  },
   {
     id: "yt-1",
     title: "High-Retention YouTube Commercial Edit & Narrative Flow",
@@ -286,6 +326,66 @@ export const PROJECTS: ProjectItem[] = [
       subscribersGained: "Story Driven"
     }
   },
+  {
+    id: "motion-tour-button",
+    title: "The Tour Button Nobody Finds",
+    client: "UI Motion Explainer",
+    category: "motion",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/WG_iUyb7-NM/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/WG_iUyb7-NM",
+    videoType: "youtube",
+    duration: "0:18",
+    views: "Motion Short",
+    description: "Vertical UI motion graphic explainer highlighting search discovery and user experience using clean mobile screen mockups and rhythmic cuts.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "UI Explainer (0:18)",
+      subscribersGained: "9:16 Motion Graphics"
+    }
+  },
+  {
+    id: "motion-parent-search",
+    title: "Parent Search",
+    client: "Web & Brand Motion Reel",
+    category: "motion",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/x4pBvlqt1V8/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/x4pBvlqt1V8",
+    videoType: "youtube",
+    duration: "0:17",
+    views: "Kinetic Type",
+    description: "Crisp vertical promo combining bold kinetic typography and laptop website mockups to emphasize first impressions before visitors click.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "Brand Motion (0:17)",
+      subscribersGained: "9:16 Promo Short"
+    }
+  },
+  {
+    id: "motion-most-people",
+    title: "Most People",
+    client: "Website Assistant Promo",
+    category: "motion",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/ZXCNqP41WAE/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/ZXCNqP41WAE",
+    videoType: "youtube",
+    duration: "0:19",
+    views: "UI Animation",
+    description: "Clean vertical motion graphics reel featuring floating website assistant UI cards, highlighted callouts, and sharp visual storytelling.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "UI Showcase (0:19)",
+      subscribersGained: "9:16 SaaS Animation"
+    }
+  },
 
   // ==========================================
   // 3. AI VIDEO & GENERATIVE VISUALS
@@ -340,6 +440,86 @@ export const PROJECTS: ProjectItem[] = [
     description: "Futuristic generative concept video with fluid transitions, ambient soundscapes, and cinematic atmosphere.",
     softwareUsed: ["Midjourney", "Runway", "After Effects"],
     featured: false,
+  },
+  {
+    id: "ai-pixivoice-launch",
+    title: "Pixivoice Master Launch Film",
+    client: "Pixivoice",
+    category: "ai",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/vYWyfl1I0bY/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/vYWyfl1I0bY",
+    videoType: "youtube",
+    duration: "1:30",
+    views: "Launch Film",
+    description: "Vertical commercial launch film for Pixivoice combining photorealistic AI-generated scenes, Bangla voiceover captions, and live mobile app UI mockups.",
+    softwareUsed: ["Runway Gen-3", "After Effects", "Premiere Pro"],
+    featured: true,
+    metrics: {
+      views: "Master Launch (1:30)",
+      subscribersGained: "AI Commercial Film"
+    }
+  },
+  {
+    id: "ai-meet-matilda",
+    title: "Meet Matilda",
+    client: "AI Voice Assistant",
+    category: "ai",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/PxNG2jvqy1E/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/PxNG2jvqy1E",
+    videoType: "youtube",
+    duration: "0:23",
+    views: "AI Avatar",
+    description: "Vertical product reel introducing Matilda, an AI voice and text service assistant, presented with crisp laptop UI framing and motion typography.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "AI Assistant (0:23)",
+      subscribersGained: "9:16 Product Reel"
+    }
+  },
+  {
+    id: "ai-two-calls",
+    title: "Two Calls, One Busy Owner",
+    client: "HumanXLab",
+    category: "ai",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/rmhEDCh1hSY/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/rmhEDCh1hSY",
+    videoType: "youtube",
+    duration: "0:20",
+    views: "AI Receptionist",
+    description: "Vertical SaaS promo for HumanXLab's AI Receptionist highlighting how automated call and chat handling keeps busy business owners responsive.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "AI Promo (0:20)",
+      subscribersGained: "HumanXLab Campaign"
+    }
+  },
+  {
+    id: "ai-business-closed",
+    title: "The Business Is Closed",
+    client: "HumanXLab",
+    category: "ai",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/yULtgrCgLIA/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/yULtgrCgLIA",
+    videoType: "youtube",
+    duration: "0:20",
+    views: "AI Receptionist",
+    description: "After-hours AI receptionist showcase for HumanXLab demonstrating 24/7 automated customer inquiries with clean laptop UI animation.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "AI Promo (0:20)",
+      subscribersGained: "HumanXLab Campaign"
+    }
   },
 
   // ==========================================
