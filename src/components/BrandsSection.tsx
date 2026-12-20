@@ -20,12 +20,19 @@ export const BrandsSection: React.FC = () => {
       logo: '/brands/micronetbd.png',
       imgClass: 'max-h-14 sm:max-h-16',
     },
+    {
+      name: 'Zenbitx LLC',
+      subtitle: 'Client Partner',
+      logo: '/brands/zenbitx.png',
+      imgClass: 'max-h-16 sm:max-h-20',
+    },
   ];
 
   const brands = [
     { name: 'KURKURI LTD.', tag: 'Partner' },
     { name: 'SHIKKHA SQUARED', tag: 'Education' },
     { name: 'MICRONETBD', tag: 'Partner' },
+    { name: 'ZENBITX LLC', tag: 'Partner' },
     { name: 'PIXIVOICE', tag: 'AI SaaS' },
     { name: 'HUMANXLAB', tag: 'AI Automation' },
     { name: 'PIXIZEN STUDIO', tag: 'Real Estate' },
@@ -49,9 +56,9 @@ export const BrandsSection: React.FC = () => {
         </h2>
       </div>
 
-      {/* Featured Company Logo Cards (Kurkuri Ltd., Shikkha Squared, Micronetbd) */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 mb-10">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+      {/* Featured Company Logo Cards (Kurkuri Ltd., Shikkha Squared, Micronetbd, Zenbitx LLC) */}
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
           {featuredCompanies.map((company) => (
             <div
               key={company.name}
