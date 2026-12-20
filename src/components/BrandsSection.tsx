@@ -1,13 +1,34 @@
 import React from 'react';
 
 export const BrandsSection: React.FC = () => {
+  const featuredCompanies = [
+    {
+      name: 'Kurkuri Ltd.',
+      subtitle: 'Where Dreams and Reality Meet',
+      logo: '/brands/kurkuri.png',
+      imgClass: 'max-h-20 sm:max-h-24',
+    },
+    {
+      name: 'Shikkha Squared',
+      subtitle: 'O & A Level · Cambridge & Edexcel',
+      logo: '/brands/shikkha-squared.png',
+      imgClass: 'max-h-20 sm:max-h-24',
+    },
+    {
+      name: 'Micronetbd',
+      subtitle: 'Client Partner',
+      logo: '/brands/micronetbd.png',
+      imgClass: 'max-h-14 sm:max-h-16',
+    },
+  ];
+
   const brands = [
+    { name: 'KURKURI LTD.', tag: 'Partner' },
+    { name: 'SHIKKHA SQUARED', tag: 'Education' },
+    { name: 'MICRONETBD', tag: 'Partner' },
     { name: 'PIXIVOICE', tag: 'AI SaaS' },
     { name: 'HUMANXLAB', tag: 'AI Automation' },
     { name: 'PIXIZEN STUDIO', tag: 'Real Estate' },
-    { name: 'CLOUDSCALE', tag: 'SaaS Launch' },
-    { name: 'FUTURETECH', tag: 'YouTube' },
-    { name: 'GROWTHPULSE', tag: 'Viral Reels' },
   ];
 
   const creatorFrames = [
@@ -64,6 +85,34 @@ export const BrandsSection: React.FC = () => {
         </h2>
       </div>
 
+      {/* Featured Company Logo Cards (Kurkuri Ltd., Shikkha Squared, Micronetbd) */}
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+          {featuredCompanies.map((company) => (
+            <div
+              key={company.name}
+              className="card-obsidian rounded-2xl p-3.5 sm:p-4 flex flex-col gap-3 group hover:-translate-y-0.5"
+            >
+              <div className="w-full h-28 sm:h-32 rounded-xl bg-white flex items-center justify-center p-4 overflow-hidden">
+                <img
+                  src={company.logo}
+                  alt={company.name}
+                  className={`${company.imgClass} w-auto max-w-full object-contain group-hover:scale-105 transition-transform duration-300`}
+                />
+              </div>
+              <div className="text-center px-1 pb-0.5">
+                <h3 className="font-display font-bold text-xs uppercase text-white tracking-tight group-hover:text-flame transition-colors">
+                  {company.name}
+                </h3>
+                <p className="font-sans text-[10px] text-ink-400 mt-0.5 leading-snug line-clamp-1">
+                  {company.subtitle}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
       {/* Subtle Brand Name Strip */}
       <div className="relative overflow-hidden py-3 mb-5">
         <div className="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-black to-transparent z-10" />
@@ -86,7 +135,7 @@ export const BrandsSection: React.FC = () => {
         </div>
       </div>
 
-      {/* Monochrome Creator Portrait Row (Matches Reference Slice 1) */}
+      {/* Monochrome Creator Portrait Row */}
       <div className="relative overflow-hidden py-2 mb-12">
         <div className="pointer-events-none absolute inset-y-0 left-0 w-20 sm:w-36 bg-gradient-to-r from-black to-transparent z-10" />
         <div className="pointer-events-none absolute inset-y-0 right-0 w-20 sm:w-36 bg-gradient-to-l from-black to-transparent z-10" />
