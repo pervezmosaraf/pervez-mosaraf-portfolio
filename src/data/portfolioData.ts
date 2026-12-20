@@ -386,10 +386,90 @@ export const PROJECTS: ProjectItem[] = [
       subscribersGained: "9:16 SaaS Animation"
     }
   },
+  {
+    id: "motion-travel-agency",
+    title: "Travel Agency",
+    client: "Pixizen Studio",
+    category: "motion",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/EidwdpGyE4A/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/EidwdpGyE4A",
+    videoType: "youtube",
+    duration: "0:28",
+    views: "Motion Explainer",
+    description: "Vertical motion graphics reel for Pixizen Studio showcasing cinematic travel video workflows and promotional reel node animations.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "Motion Reel (0:28)",
+      subscribersGained: "Pixizen Studio"
+    }
+  },
+  {
+    id: "motion-zenbify-automation",
+    title: "Corporate Business Automation",
+    client: "Zenbify",
+    category: "motion",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/BLXKLu5J0XY/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/BLXKLu5J0XY",
+    videoType: "youtube",
+    duration: "1:10",
+    views: "3D UI Motion",
+    description: "3D glass UI SaaS product animation for Zenbify demonstrating instant e-commerce store connection and automated business workflows.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "SaaS Promo (1:10)",
+      subscribersGained: "Zenbify Campaign"
+    }
+  },
+  {
+    id: "motion-zenbify-productivity",
+    title: "One Platform, More Productivity",
+    client: "Zenbify",
+    category: "motion",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/DTRJdamxWQA/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/DTRJdamxWQA",
+    videoType: "youtube",
+    duration: "0:59",
+    views: "UI Workflow",
+    description: "Vertical product workflow explainer for Zenbify connecting AI Assistant order confirmation, payment verification, and courier booking.",
+    softwareUsed: ["After Effects", "Premiere Pro", "Illustrator"],
+    featured: true,
+    metrics: {
+      views: "SaaS Workflow (0:59)",
+      subscribersGained: "Zenbify Campaign"
+    }
+  },
 
   // ==========================================
   // 3. AI VIDEO & GENERATIVE VISUALS
   // ==========================================
+  {
+    id: "ai-skincare-commercial",
+    title: "Skincare Commercial",
+    client: "AI Commercial Production",
+    category: "ai",
+    format: "16:9",
+    aspectRatio: "16/9",
+    thumbnailUrl: "https://img.youtube.com/vi/Z9YBEqOedOs/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/Z9YBEqOedOs",
+    videoType: "youtube",
+    duration: "0:35",
+    views: "AI Commercial",
+    description: "Widescreen 16:9 generative AI beauty commercial combining photorealistic salon storytelling with crisp mobile product stream compositing.",
+    softwareUsed: ["Runway Gen-3", "After Effects", "Premiere Pro"],
+    featured: true,
+    metrics: {
+      views: "Brand Film (0:35)",
+      subscribersGained: "AI Commercial 16:9"
+    }
+  },
   {
     id: "ai-1",
     title: "Next-Gen AI Video Production & Visual Storytelling",
@@ -519,6 +599,26 @@ export const PROJECTS: ProjectItem[] = [
     metrics: {
       views: "AI Promo (0:20)",
       subscribersGained: "HumanXLab Campaign"
+    }
+  },
+  {
+    id: "ai-zenbify-packing",
+    title: "Product Changes M to L",
+    client: "Zenbify",
+    category: "ai",
+    format: "9:16",
+    aspectRatio: "9/16",
+    thumbnailUrl: "https://img.youtube.com/vi/-pLFW6gRoa4/maxresdefault.jpg",
+    videoUrl: "https://www.youtube-nocookie.com/embed/-pLFW6gRoa4",
+    videoType: "youtube",
+    duration: "0:21",
+    views: "AI + HUD Reel",
+    description: "Vertical AI commercial reel for Zenbify featuring a live order fulfillment presenter with futuristic holographic packing verification UI.",
+    softwareUsed: ["Runway Gen-3", "After Effects", "Premiere Pro"],
+    featured: true,
+    metrics: {
+      views: "AI Promo (0:21)",
+      subscribersGained: "Zenbify Campaign"
     }
   },
 
