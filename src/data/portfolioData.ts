@@ -847,11 +847,12 @@ export const EDITING_TOOLKIT = [
   { name: "Adobe Premiere Pro", category: "NLE / Editing", icon: "Pr", color: "bg-obsidian-850" },
   { name: "After Effects", category: "VFX & Motion", icon: "Ae", color: "bg-obsidian-850" },
   { name: "DaVinci Resolve", category: "Color Grading", icon: "Dr", color: "bg-obsidian-850" },
-  { name: "Runway Gen-3", category: "Generative AI", icon: "Rw", color: "bg-flame" },
-  { name: "Midjourney v6", category: "AI Visuals", icon: "Mj", color: "bg-flame" },
   { name: "CapCut Pro", category: "Viral Subtitles", icon: "Cc", color: "bg-obsidian-850" },
   { name: "Adobe Illustrator", category: "Vector Assets", icon: "Ai", color: "bg-obsidian-850" },
-  { name: "Adobe Audition", category: "Sound Design", icon: "Au", color: "bg-obsidian-850" },
+  { name: "Runway Gen-3", category: "Generative AI", icon: "Rw", color: "bg-flame" },
+  { name: "Google Flow", category: "AI Filmmaking", icon: "Gf", color: "bg-flame" },
+  { name: "Claude", category: "Creative Scripting", icon: "Cl", color: "bg-flame" },
+  { name: "ChatGPT", category: "Story & Concepts", icon: "Gp", color: "bg-flame" },
 ];
 
 export const WORKFLOW_STEPS = [
