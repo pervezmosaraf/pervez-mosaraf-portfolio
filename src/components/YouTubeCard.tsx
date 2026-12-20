@@ -1,5 +1,5 @@
 import React from 'react';
-import { Play, Eye, TrendingUp } from 'lucide-react';
+import { Play } from 'lucide-react';
 import type { ProjectItem } from '../types';
 
 interface YouTubeCardProps {
@@ -8,86 +8,65 @@ interface YouTubeCardProps {
 }
 
 export const YouTubeCard: React.FC<YouTubeCardProps> = ({ project, onSelect }) => {
+  const categoryLabel =
+    project.category === 'motion'
+      ? 'Motion'
+      : project.category === 'ai'
+        ? 'AI Video'
+        : 'YouTube';
+
   return (
-    <div 
+    <div
       onClick={() => onSelect(project)}
-      className="group glass-card rounded-2xl overflow-hidden cursor-pointer flex flex-col h-full border border-ocean hover:border-accent transition-all duration-300"
+      className="group card-obsidian rounded-xl overflow-hidden cursor-pointer flex flex-col h-full"
     >
-      {/* 16:9 Thumbnail Container */}
-      <div className="relative aspect-video w-full overflow-hidden bg-dark-900">
+      {/* 16:9 Thumbnail Container (Reference Slice 3 Style: Always-visible glowing orange play icon) */}
+      <div className="relative aspect-video w-full overflow-hidden bg-black">
         <img
           src={project.thumbnailUrl}
           alt={project.title}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 brightness-90 group-hover:brightness-100"
+          className="w-full h-full object-cover brightness-[0.82] group-hover:brightness-95 group-hover:scale-105 transition-all duration-500"
           loading="lazy"
         />
 
+        {/* Subtle bottom vignette */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/30 pointer-events-none" />
+
         {/* Top Floating Badges */}
-        <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
-          <span className="px-2.5 py-1 rounded-md bg-dark-950 text-[11px] font-semibold text-accent border border-ocean uppercase tracking-wider font-sans">
-            {project.category === 'motion'
-              ? 'Motion Graphics'
-              : project.category === 'ai'
-                ? 'AI Video'
-                : 'YouTube'}
+        <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2 pointer-events-none">
+          <span className="px-2 py-0.5 rounded bg-black/80 backdrop-blur-sm text-[9px] font-sans font-bold text-flame border border-white/10 uppercase tracking-[0.14em]">
+            {categoryLabel}
           </span>
           {project.duration && (
-            <span className="px-2 py-0.5 rounded bg-dark-950 text-[11px] font-mono text-sand-200 border border-ocean/40">
+            <span className="px-2 py-0.5 rounded bg-black/80 backdrop-blur-sm text-[10px] font-sans font-semibold text-ink-200 border border-white/10">
               {project.duration}
             </span>
           )}
         </div>
 
-        {/* Center Hover Play Button with 10% Accent */}
-        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-          <div className="w-14 h-14 rounded-full bg-accent text-dark-950 flex items-center justify-center shadow-xl group-hover:scale-110 active:scale-95 transition-transform">
-            <Play className="w-6 h-6 fill-dark-950 text-dark-950 translate-x-[1.5px]" />
+        {/* Always-Visible Centered Flame-Orange Play Button (Signature Reference Look) */}
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+          <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-[#FF6526] to-[#DF3E04] flex items-center justify-center shadow-[0_0_24px_rgba(255,85,26,0.6)] group-hover:scale-110 transition-transform duration-300">
+            <Play className="w-4 h-4 sm:w-5 sm:h-5 fill-white text-white translate-x-[1px]" />
           </div>
-        </div>
-
-        {/* Bottom Metrics Bar over thumbnail */}
-        <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-          {project.views && (
-            <span className="flex items-center gap-1 font-medium text-sand-200 bg-dark-950 px-2 py-0.5 rounded border border-ocean/60">
-              <Eye className="w-3.5 h-3.5 text-accent" /> {project.views}
-            </span>
-          )}
-          {project.retentionRate && (
-            <span className="flex items-center gap-1 font-semibold text-emerald-400 bg-dark-950 px-2 py-0.5 rounded border border-emerald-500/40">
-              <TrendingUp className="w-3.5 h-3.5" /> {project.retentionRate}
-            </span>
-          )}
         </div>
       </div>
 
-      {/* Card Info */}
-      <div className="p-4 sm:p-5 flex flex-col justify-between flex-grow">
+      {/* Compact Dark Metadata Strip */}
+      <div className="p-3.5 sm:p-4 flex flex-col justify-between flex-grow bg-[#0B0B0D]">
         <div>
-          <div className="text-xs text-sand-400 font-medium mb-1 font-sans">
+          <div className="text-[10px] font-sans font-semibold uppercase tracking-[0.14em] text-ink-500 mb-1 line-clamp-1">
             {project.client}
           </div>
-          <h3 className="font-display font-bold text-base sm:text-lg text-white group-hover:text-accent transition-colors line-clamp-2 mb-2">
+          <h4 className="font-display font-bold text-xs sm:text-sm text-white group-hover:text-flame transition-colors line-clamp-2 leading-snug">
             {project.title}
-          </h3>
-          <p className="text-xs sm:text-sm text-sand-300/90 line-clamp-2 mb-4 leading-relaxed font-sans">
-            {project.description}
-          </p>
+          </h4>
         </div>
 
-        {/* Software Tags */}
-        <div className="flex flex-wrap items-center gap-1.5 pt-3 border-t border-ocean/60">
-          {project.softwareUsed.slice(0, 3).map((tool) => (
-            <span
-              key={tool}
-              className="px-2 py-0.5 rounded text-[10px] font-medium bg-dark-900 text-sand-300 border border-ocean/60 font-sans"
-            >
-              {tool}
-            </span>
-          ))}
-          {project.softwareUsed.length > 3 && (
-            <span className="text-[10px] text-sand-500 font-sans">
-              +{project.softwareUsed.length - 3}
-            </span>
+        <div className="flex items-center justify-between gap-2 mt-3 pt-2.5 border-t border-white/[0.06] text-[10px] font-sans">
+          <span className="text-ink-400 line-clamp-1">{project.softwareUsed.slice(0, 2).join(' · ')}</span>
+          {project.views && (
+            <span className="text-flame font-semibold shrink-0">{project.views}</span>
           )}
         </div>
       </div>

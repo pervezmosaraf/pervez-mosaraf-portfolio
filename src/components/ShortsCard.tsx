@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { Play, Eye, Sparkles } from 'lucide-react';
+import { Play } from 'lucide-react';
 import type { ProjectItem } from '../types';
 
 interface ShortsCardProps {
@@ -26,17 +26,24 @@ export const ShortsCard: React.FC<ShortsCardProps> = ({ project, onSelect }) => 
     }
   };
 
+  const badgeText =
+    project.category === 'motion'
+      ? 'Motion'
+      : project.category === 'ai'
+        ? 'AI Video'
+        : project.title.toLowerCase().includes('real estate')
+          ? 'Real Estate'
+          : '9:16 Reel';
+
   return (
     <div
       onClick={() => onSelect(project)}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className="group relative cursor-pointer flex flex-col items-center"
+      className="group relative cursor-pointer"
     >
-      {/* Smartphone-inspired bezel shell with 60% Midnight Navy & 30% Ocean Blue Border */}
-      <div className="relative w-full aspect-[9/16] rounded-2xl sm:rounded-3xl overflow-hidden bg-dark-900 border-2 border-ocean group-hover:border-accent shadow-xl transition-all duration-300 transform group-hover:-translate-y-1.5">
-        
-        {/* Dynamic Video or Thumbnail */}
+      {/* Vertical 9:16 Frame (Exact Reference Slice 3 Density & Glowing Play Button) */}
+      <div className="relative w-full aspect-[9/16] rounded-xl overflow-hidden bg-[#0B0B0D] border border-white/[0.08] group-hover:border-flame/60 shadow-[0_12px_30px_rgba(0,0,0,0.65)] transition-all duration-300 group-hover:-translate-y-1">
         {project.videoType === 'mp4' ? (
           <video
             ref={videoRef}
@@ -45,73 +52,58 @@ export const ShortsCard: React.FC<ShortsCardProps> = ({ project, onSelect }) => 
             muted
             loop
             playsInline
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            className="w-full h-full object-cover brightness-[0.85] group-hover:brightness-100 group-hover:scale-105 transition-all duration-500"
           />
         ) : (
           <img
             src={project.thumbnailUrl}
             alt={project.title}
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            className="w-full h-full object-cover brightness-[0.85] group-hover:brightness-100 group-hover:scale-105 transition-all duration-500"
             loading="lazy"
           />
         )}
 
-        {/* Top bar indicators */}
-        <div className="absolute top-3 left-3 right-3 flex items-center justify-between pointer-events-none z-10">
-          <span className="px-2 py-0.5 rounded-full bg-dark-950 text-[10px] font-bold uppercase tracking-wider text-accent border border-ocean font-sans">
-            {project.category === 'motion'
-              ? 'Motion'
-              : project.category === 'ai'
-                ? 'AI Video'
-                : project.title.toLowerCase().includes('real estate')
-                  ? 'Real Estate'
-                  : '9:16 Reel'}
+        {/* Strong Cinematic Dark Scrim for High-Contrast Text over Bright Thumbnails */}
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.08) 32%, rgba(0,0,0,0.55) 66%, rgba(0,0,0,0.96) 100%)',
+          }}
+        />
+
+        {/* Top Badges */}
+        <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1.5 pointer-events-none z-10">
+          <span className="px-2 py-0.5 rounded bg-black/80 backdrop-blur-sm text-[9px] font-sans font-bold uppercase tracking-[0.12em] text-flame border border-white/10">
+            {badgeText}
           </span>
-          {project.retentionRate && (
-            <span className="px-2 py-0.5 rounded-full bg-dark-950 text-[10px] font-bold text-emerald-400 border border-emerald-500/40 font-sans">
-              {project.retentionRate}
+          {project.duration && (
+            <span className="px-1.5 py-0.5 rounded bg-black/80 backdrop-blur-sm text-[9px] font-sans font-semibold text-ink-200 border border-white/10">
+              {project.duration}
             </span>
           )}
         </div>
 
-        {/* Center Hover Action Button with Solid 10% Accent (#55D0EC) */}
+        {/* Always-Visible Centered Glowing Flame-Orange Play Button */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <div className={`w-14 h-14 rounded-full bg-accent text-dark-950 flex items-center justify-center shadow-xl transition-all duration-300 ${
-            isHovered ? 'scale-110 opacity-100' : 'scale-90 opacity-0 group-hover:opacity-100'
-          }`}>
-            <Play className="w-6 h-6 fill-dark-950 text-dark-950 translate-x-[1.5px]" />
+          <div
+            className={`w-11 h-11 rounded-full bg-gradient-to-br from-[#FF6526] to-[#DF3E04] flex items-center justify-center shadow-[0_0_24px_rgba(255,85,26,0.65)] transition-transform duration-300 ${
+              isHovered ? 'scale-110' : 'scale-100'
+            }`}
+          >
+            <Play className="w-4 h-4 fill-white text-white translate-x-[1px]" />
           </div>
         </div>
 
-        {/* Solid Bottom Details Bar */}
-        <div className="absolute bottom-0 left-0 right-0 bg-dark-950/95 border-t border-ocean/60 p-3 z-10 pointer-events-none">
-          <div className="text-[11px] font-semibold text-sand-400 mb-1 line-clamp-1 font-sans">
+        {/* Bottom Info */}
+        <div className="absolute bottom-0 left-0 right-0 p-3 z-10 pointer-events-none">
+          <div className="text-[9px] font-sans font-semibold uppercase tracking-[0.14em] text-ink-400 mb-0.5 line-clamp-1">
             {project.client}
           </div>
-          <h4 className="text-white font-display font-bold text-sm sm:text-base leading-tight line-clamp-2 mb-2 group-hover:text-accent transition-colors">
+          <h4 className="font-display font-bold text-xs text-white leading-snug line-clamp-2 group-hover:text-flame transition-colors">
             {project.title}
           </h4>
-
-          {/* Metrics bar */}
-          <div className="flex items-center justify-between text-[11px] pt-1.5 border-t border-ocean/40 text-sand-300 font-sans">
-            <span className="flex items-center gap-1 font-semibold text-white">
-              <Eye className="w-3.5 h-3.5 text-accent" /> {project.views}
-            </span>
-            <span className="flex items-center gap-1 text-[10px] text-sand-400">
-              <Sparkles className="w-3 h-3 text-accent" /> Viral Cut
-            </span>
-          </div>
         </div>
-
-      </div>
-
-      {/* Software pills under the card */}
-      <div className="w-full flex items-center justify-center gap-1.5 mt-2.5">
-        {project.softwareUsed.slice(0, 2).map((s) => (
-          <span key={s} className="px-2 py-0.5 rounded text-[10px] bg-dark-900 text-sand-300 border border-ocean/60 font-sans">
-            {s}
-          </span>
-        ))}
       </div>
     </div>
   );

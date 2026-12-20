@@ -1,195 +1,105 @@
-import React, { useState } from 'react';
-import { Play, Sparkles, ArrowRight, Star, Layers, Scissors, Volume2 } from 'lucide-react';
-import { PERSONAL_INFO } from '../data/portfolioData';
+import React from 'react';
+import { ArrowRight, Play, Sparkles, Zap, Users } from 'lucide-react';
 
 interface HeroProps {
   onOpenShowreel: () => void;
 }
 
 export const Hero: React.FC<HeroProps> = ({ onOpenShowreel }) => {
-  const [isPlayingInline, setIsPlayingInline] = useState(false);
+  const pillars = [
+    {
+      icon: <Sparkles className="w-4 h-4 text-flame" />,
+      title: 'Precision Editing',
+      caption: 'Every frame engineered for retention',
+    },
+    {
+      icon: <Zap className="w-4 h-4 text-flame" />,
+      title: 'Fast Turnaround',
+      caption: '24–48h delivery for viral reels',
+    },
+    {
+      icon: <Users className="w-4 h-4 text-flame" />,
+      title: 'Client-First Vision',
+      caption: 'Seamless Frame.io review workflow',
+    },
+  ];
 
   return (
-    <section className="relative min-h-[96vh] flex flex-col items-center justify-center pt-28 pb-16 overflow-hidden studio-grid">
-      
-      {/* Structural clean circular orbital rings in Ocean Blue #244F78 & Neon Cyan #55D0EC */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] sm:w-[750px] h-[320px] sm:h-[420px] rounded-full border border-accent/25 pointer-events-none -z-10 transform -rotate-6" />
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] sm:w-[950px] h-[400px] sm:h-[520px] rounded-full border border-ocean/50 pointer-events-none -z-10 transform rotate-3" />
+    <section
+      id="home"
+      className="relative min-h-[90vh] flex flex-col items-center justify-center pt-32 pb-20 overflow-hidden bg-black"
+    >
+      {/* Signature Ambient Ember Glow */}
+      <div className="absolute inset-0 ember-glow-hero pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 w-full">
-        
-        {/* Availability Pill */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-ocean text-xs font-semibold text-sand-200 mb-6">
-          <span className="flex h-2 w-2 relative">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
-          </span>
-          <span className="text-accent tracking-wide uppercase text-[11px] font-bold">Available For Q2/Q3 Projects</span>
-          <span className="text-sand-500">•</span>
-          <span className="text-sand-300 font-sans">Full Channel Retainers & Single Edits</span>
-        </div>
+      {/* Ultra-subtle fine grid texture */}
+      <div
+        className="absolute inset-0 pointer-events-none opacity-[0.04]"
+        style={{
+          backgroundImage:
+            'linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px)',
+          backgroundSize: '64px 64px',
+        }}
+      />
 
-        {/* Main Headline (Flow and Typography matching reference design) */}
-        <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white max-w-5xl mx-auto leading-[1.08] mb-6">
-          Editing Stories <br className="hidden sm:inline" />
-          That <span className="text-accent">Inspire Audiences</span>
-        </h1>
-
-        {/* Subtitle in Inter & High-Contrast Typography */}
-        <p className="font-sans text-sand-300 text-base sm:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed mb-8 font-normal">
-          High-retention YouTube video editing, SaaS product motion graphics, and viral 9:16 reels engineered to capture attention in 3 seconds and scale conversions.
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full">
+        {/* Micro Eyebrow */}
+        <p className="eyebrow mb-6 tracking-[0.3em] text-ink-300">
+          Video Editor <span className="text-flame mx-1.5">&amp;</span> Motion Designer
         </p>
 
-        {/* Action Buttons & Social Proof Pill */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mb-14">
+        {/* Massive Wide Stacked Display Headline (Reference Signature) */}
+        <h1 className="font-display font-black uppercase tracking-[-0.04em] leading-[0.94] mb-6 select-none">
+          <span className="block text-[clamp(2.8rem,9.2vw,7.4rem)] text-white">
+            PERVEZ
+          </span>
+          <span className="block text-[clamp(2.6rem,8.6vw,6.9rem)] text-flame-gradient">
+            MOSARAF
+          </span>
+        </h1>
+
+        {/* Concise Subline */}
+        <p className="font-sans text-[11px] sm:text-xs md:text-sm uppercase tracking-[0.22em] text-ink-400 max-w-2xl mx-auto mb-9 leading-relaxed">
+          High-Retention YouTube Edits · SaaS Product Animations · Viral Reels &amp; AI Films
+        </p>
+
+        {/* Compact Action Buttons */}
+        <div className="flex flex-wrap items-center justify-center gap-3.5 mb-16">
           <a
             href="#portfolio"
-            className="btn-brand flex items-center justify-center gap-2.5 text-sm px-8 py-4"
+            className="btn-flame px-7 py-3.5 rounded-md text-xs inline-flex items-center gap-2"
           >
-            <span>See My Work</span>
-            <ArrowRight className="w-4 h-4" />
+            Explore Videos
+            <ArrowRight className="w-3.5 h-3.5" />
           </a>
-
-          {/* Social Proof Badges with Avatars */}
-          <div className="flex items-center gap-3 px-4 py-2.5 rounded-full glass-panel border border-ocean">
-            <div className="flex -space-x-2.5 overflow-hidden">
-              <img className="inline-block h-8 w-8 rounded-full ring-2 ring-dark-950 object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Creator" />
-              <img className="inline-block h-8 w-8 rounded-full ring-2 ring-dark-950 object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Creator" />
-              <img className="inline-block h-8 w-8 rounded-full ring-2 ring-dark-950 object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Creator" />
-            </div>
-            <div className="text-left font-sans">
-              <div className="flex items-center text-accent text-xs">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3 h-3 fill-accent" />
-                ))}
-              </div>
-              <span className="text-[11px] text-sand-300 font-medium">4.9/5 from 80+ Creators</span>
-            </div>
-          </div>
+          <button
+            onClick={onOpenShowreel}
+            className="px-6 py-3.5 rounded-md border border-white/15 bg-white/[0.03] hover:border-flame/50 hover:bg-white/[0.06] text-white font-sans font-semibold text-xs uppercase tracking-[0.12em] inline-flex items-center gap-2 transition-all cursor-pointer"
+          >
+            <Play className="w-3.5 h-3.5 fill-flame text-flame" />
+            Watch Showreel
+          </button>
         </div>
 
-        {/* Hero Video Editor Mockup Window */}
-        <div className="max-w-4xl mx-auto mb-14 relative group">
-          <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-ocean bg-dark-900 shadow-2xl group-hover:border-accent transition-all duration-300">
-            
-            {/* Top Editor Toolbar */}
-            <div className="flex items-center justify-between px-4 py-2.5 bg-dark-950 border-b border-ocean/60 text-xs text-sand-400">
-              <div className="flex items-center gap-2">
-                <span className="w-3 h-3 rounded-full bg-red-500 inline-block" />
-                <span className="w-3 h-3 rounded-full bg-accent inline-block" />
-                <span className="w-3 h-3 rounded-full bg-emerald-500 inline-block" />
-                <span className="ml-2 font-mono text-[11px] text-sand-300 hidden sm:inline">
-                  Timeline — {PERSONAL_INFO.showreel.title}
-                </span>
+        {/* 3 Vertical-Divider Value Pillars (Reference Hero Bottom Row) */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 max-w-3xl mx-auto pt-4 divide-y sm:divide-y-0 sm:divide-x divide-white/[0.1]">
+          {pillars.map((pillar) => (
+            <div
+              key={pillar.title}
+              className="px-6 py-5 sm:py-2 flex flex-col items-center text-center gap-2"
+            >
+              <div className="w-8 h-8 rounded-lg bg-flame/[0.08] border border-flame/25 flex items-center justify-center">
+                {pillar.icon}
               </div>
-              <div className="flex items-center gap-3">
-                <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-accent text-dark-950 font-bold uppercase tracking-wider">
-                  4K 60FPS
-                </span>
-                <span className="font-mono text-[11px] text-sand-400">00:01:45:12</span>
-              </div>
+              <h3 className="font-sans font-bold text-[11px] uppercase tracking-[0.18em] text-white">
+                {pillar.title}
+              </h3>
+              <p className="font-sans text-[11px] text-ink-400 leading-snug max-w-[190px]">
+                {pillar.caption}
+              </p>
             </div>
-
-            {/* Video Area */}
-            {isPlayingInline ? (
-              <div className="relative aspect-video w-full overflow-hidden bg-black">
-                <iframe
-                  src={`${PERSONAL_INFO.showreel.videoUrl}?autoplay=1&rel=0`}
-                  title={PERSONAL_INFO.showreel.title}
-                  className="w-full h-full border-0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
-              </div>
-            ) : (
-              <div 
-                className="relative aspect-video w-full overflow-hidden cursor-pointer"
-                onClick={() => setIsPlayingInline(true)}
-              >
-                <img 
-                  src={PERSONAL_INFO.showreel.thumbnail} 
-                  alt="Featured SaaS Animation Preview" 
-                  className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-700 brightness-[0.8] group-hover:brightness-[0.95]"
-                />
-                
-                {/* Center Solid Play Button in 10% Accent (#55D0EC) */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-18 h-18 sm:w-20 sm:h-20 rounded-full bg-accent hover:bg-accent-hover text-dark-950 flex items-center justify-center shadow-2xl group-hover:scale-110 active:scale-95 transition-all">
-                    <Play className="w-8 h-8 fill-dark-950 text-dark-950 translate-x-[2px]" />
-                  </div>
-                </div>
-
-                {/* Badges on Video Preview */}
-                <div className="absolute top-4 left-4 flex items-center gap-2">
-                  <span className="px-3 py-1 rounded-full bg-dark-950 text-xs font-semibold text-accent border border-ocean flex items-center gap-1.5 font-sans">
-                    <Sparkles className="w-3.5 h-3.5 text-accent" />
-                    Featured SaaS Animation
-                  </span>
-                  <span className="px-2.5 py-1 rounded-full bg-accent text-[11px] font-bold text-dark-950 uppercase tracking-wider font-sans">
-                    Watch Now
-                  </span>
-                </div>
-
-                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-left">
-                  <div>
-                    <h3 className="text-white font-display font-bold text-lg sm:text-xl">
-                      {PERSONAL_INFO.showreel.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-sand-300 font-sans">
-                      Click to play immediately — Clean UI motion graphics, rhythm cuts & sound design
-                    </p>
-                  </div>
-                  <span className="hidden sm:inline-flex px-3 py-1 rounded-md bg-dark-950 border border-ocean text-xs font-semibold text-accent">
-                    Watch Reel ▶
-                  </span>
-                </div>
-              </div>
-            )}
-
-            {/* Bottom Timeline Waveform Track */}
-            <div className="bg-dark-950 px-4 py-3 border-t border-ocean/60 flex items-center justify-between text-xs text-sand-400">
-              <div className="flex items-center gap-2 sm:gap-4 overflow-x-auto">
-                <span className="flex items-center gap-1 text-[11px] text-sand-300 font-sans">
-                  <Scissors className="w-3.5 h-3.5 text-accent" /> Visual Cut
-                </span>
-                <span className="flex items-center gap-1 text-[11px] text-sand-300 font-sans">
-                  <Volume2 className="w-3.5 h-3.5 text-sand-400" /> Multi-Track SFX
-                </span>
-                <span className="flex items-center gap-1 text-[11px] text-sand-300 font-sans">
-                  <Layers className="w-3.5 h-3.5 text-accent" /> 3D Motion VFX
-                </span>
-              </div>
-              <button
-                onClick={onOpenShowreel}
-                className="text-xs text-accent font-semibold hover:underline hidden sm:inline"
-              >
-                Expand Lightbox ↗
-              </button>
-            </div>
-
-          </div>
+          ))}
         </div>
-
-        {/* Platforms & Tools Marquee Strip */}
-        <div className="border-t border-ocean/60 pt-8 max-w-4xl mx-auto">
-          <p className="text-xs uppercase tracking-widest text-sand-400 font-semibold mb-5 font-sans">
-            Trusted Production Standards & Software Stack
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-sand-300/80 text-xs sm:text-sm font-display font-semibold">
-            <span className="hover:text-accent transition-colors">Premiere Pro</span>
-            <span className="text-sand-600">•</span>
-            <span className="hover:text-accent transition-colors">After Effects</span>
-            <span className="text-sand-600">•</span>
-            <span className="hover:text-accent transition-colors">DaVinci Resolve</span>
-            <span className="text-sand-600">•</span>
-            <span className="hover:text-accent transition-colors">YouTube 16:9</span>
-            <span className="text-sand-600">•</span>
-            <span className="hover:text-accent transition-colors">Shorts & Reels</span>
-            <span className="text-sand-600">•</span>
-            <span className="hover:text-accent transition-colors">Runway Gen-3 AI</span>
-          </div>
-        </div>
-
       </div>
     </section>
   );

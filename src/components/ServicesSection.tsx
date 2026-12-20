@@ -1,5 +1,5 @@
 import React from 'react';
-import { Film, Smartphone, Layers, Bot, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Film, Smartphone, Layers, ArrowRight, Check } from 'lucide-react';
 
 interface ServicesSectionProps {
   onSelectService?: (serviceTitle: string) => void;
@@ -8,146 +8,117 @@ interface ServicesSectionProps {
 export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectService }) => {
   const services = [
     {
-      id: "video-editing",
-      title: "Video Editing",
-      category: "YouTube & Long Form",
-      description: "High-retention storytelling for YouTubers and video podcasters. We remove dead air, calibrate rhythmic pacing, color grade, and engineer immersive multi-track sound design.",
+      id: 'video-editing',
+      title: 'Video Editing',
+      subtitle: 'YouTube & Long-Form 16:9',
+      icon: <Film className="w-5 h-5 text-flame" />,
       features: [
-        "Narrative pacing & dead-air reduction",
-        "Multi-camera angle synchronization",
-        "Vocal audio mastering & noise reduction",
-        "Broadcast Rec.709 color grading"
+        'High-retention narrative pacing',
+        'Multi-cam & B-roll storytelling',
+        'Commercial & real estate edits',
+        'Vocal cleanup & sound design',
+        'Cinematic Rec.709 color grading',
       ],
-      icon: <Film className="w-6 h-6 text-accent" />,
-      tag: "16:9 Long-Form"
     },
     {
-      id: "shorts-reels",
-      title: "Shorts & Reels",
-      category: "9:16 Viral Social",
-      description: "Fast-paced vertical videos engineered for TikTok, Instagram Reels, and YouTube Shorts. Crafted with scroll-stopping hooks, kinetic typography, and audio sync.",
+      id: 'shorts-reels',
+      title: 'Shorts & Reels',
+      subtitle: 'Viral Vertical 9:16 Content',
+      icon: <Smartphone className="w-5 h-5 text-flame" />,
       features: [
-        "Hormozi / Vox-style animated subtitles",
-        "Punch-in zooms & motion tracking",
-        "Trending sound foley & bass hits",
-        "100%+ viewer retention loop engineering"
+        'Scroll-stopping 3-second hooks',
+        'Kinetic animated captions',
+        'Punch-in zooms & visual cues',
+        'Foley, risers & beat-synced cuts',
+        'Loop-engineered endings',
       ],
-      icon: <Smartphone className="w-6 h-6 text-accent-light" />,
-      tag: "9:16 Vertical"
     },
     {
-      id: "motion-graphics",
-      title: "Motion Graphics",
-      category: "2D & 3D Visual Effects",
-      description: "Clean UI screen animations, kinetic typography, isometric explainers, and 3D product renders that turn complex concepts into captivating visual metaphors.",
+      id: 'motion-ai',
+      title: 'Motion & AI',
+      subtitle: 'SaaS Demos & Generative Films',
+      icon: <Layers className="w-5 h-5 text-flame" />,
       features: [
-        "Custom kinetic typography & titles",
-        "UI screen extrusions & vector motion",
-        "3D product reveals & logo stings",
-        "Custom After Effects VFX assets"
+        'SaaS promo & workflow explainers',
+        'Clean UI & vector motion design',
+        'AI launch films & product demos',
+        'After Effects 2D / 3D VFX',
+        '4K broadcast-ready delivery',
       ],
-      icon: <Layers className="w-6 h-6 text-amber-400" />,
-      tag: "After Effects"
     },
-    {
-      id: "saas-commercial",
-      title: "SaaS & AI Visuals",
-      category: "Commercial Animation",
-      description: "High-converting product launch videos, software feature explainers, and next-gen generative AI video visuals that boost sign-ups and demonstrate product value.",
-      features: [
-        "SaaS product walkthrough & UI highlights",
-        "Generative AI video scenes (Runway Gen-3)",
-        "Commercial promo pacing & music licensing",
-        "4K ProRes & social media exports"
-      ],
-      icon: <Bot className="w-6 h-6 text-accent" />,
-      tag: "SaaS & AI"
-    }
   ];
 
   return (
-    <section id="services" className="py-24 relative overflow-hidden bg-dark-950">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        {/* Section Header (matching reference design) */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-ocean/60">
-          <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-900 border border-ocean text-accent text-xs font-semibold uppercase tracking-wider mb-4">
-              What I Do
-            </div>
-            <h2 className="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight">
-              Our <span className="text-accent">Services</span>
-            </h2>
-            <p className="font-sans text-sand-300 text-sm sm:text-base max-w-xl mt-2 leading-relaxed">
-              Comprehensive post-production solutions engineered for high retention, viral engagement, and broadcast visual quality.
-            </p>
-          </div>
+    <section
+      id="services"
+      className="relative py-24 bg-black section-divider overflow-hidden"
+    >
+      {/* Subtle warm radial glow */}
+      <div className="absolute inset-0 ember-glow-center pointer-events-none opacity-60" />
 
-          <a
-            href="#contact"
-            className="btn-brand self-start md:self-auto inline-flex items-center gap-2"
-          >
-            Get In Touch
-            <ArrowRight className="w-4 h-4" />
-          </a>
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Heading */}
+        <div className="text-center mb-14">
+          <p className="eyebrow mb-3">What I Offer</p>
+          <h2 className="font-display font-black uppercase text-2xl sm:text-4xl lg:text-[2.75rem] tracking-[-0.03em] leading-[1.02]">
+            <span className="block text-white">Services &amp;</span>
+            <span className="block text-flame-gradient">Capabilities</span>
+          </h2>
         </div>
 
-        {/* 4 Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* Exact 3-Column Dark Cards with Stacked Feature Rows (Reference Slice 2) */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
           {services.map((service) => (
             <div
               key={service.id}
-              className="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-7 border border-ocean hover:border-accent transition-all flex flex-col justify-between group"
+              className="card-obsidian rounded-2xl p-6 flex flex-col justify-between group"
             >
               <div>
-                {/* Icon & Tag */}
-                <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-2xl bg-dark-950 border border-ocean flex items-center justify-center group-hover:scale-110 group-hover:border-accent transition-all">
+                {/* Header Row */}
+                <div className="flex items-center justify-between gap-3 mb-6 pb-5 border-b border-white/[0.07]">
+                  <div className="w-10 h-10 rounded-lg bg-flame/[0.1] border border-flame/25 flex items-center justify-center shrink-0 group-hover:bg-flame/[0.16] transition-colors">
                     {service.icon}
                   </div>
-                  <span className="px-2.5 py-1 rounded-full bg-dark-950 text-[10px] font-mono text-sand-400 border border-ocean/60">
-                    {service.tag}
-                  </span>
+                  <div className="text-right">
+                    <h3 className="font-display font-bold text-base uppercase tracking-tight text-white">
+                      {service.title}
+                    </h3>
+                    <p className="font-sans text-[10px] uppercase tracking-[0.14em] text-ink-400 mt-0.5">
+                      {service.subtitle}
+                    </p>
+                  </div>
                 </div>
 
-                {/* Title */}
-                <div className="text-xs font-semibold text-accent uppercase tracking-wider mb-1 font-sans">
-                  {service.category}
-                </div>
-                <h3 className="font-display font-bold text-xl text-white group-hover:text-accent transition-colors mb-3">
-                  {service.title}
-                </h3>
-
-                {/* Description in Sand */}
-                <p className="font-sans text-xs sm:text-sm text-sand-300 leading-relaxed mb-6">
-                  {service.description}
-                </p>
-
-                {/* Features List */}
-                <ul className="space-y-2.5 mb-6 pt-4 border-t border-ocean/60">
-                  {service.features.map((feat, i) => (
-                    <li key={i} className="flex items-start gap-2 text-xs text-sand-300 font-sans">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" />
-                      <span>{feat}</span>
-                    </li>
+                {/* Stacked Dark Feature Rows */}
+                <div className="space-y-2 mb-7">
+                  {service.features.map((feat) => (
+                    <div
+                      key={feat}
+                      className="flex items-center gap-3 px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.06] group-hover:border-white/[0.09] transition-colors"
+                    >
+                      <span className="w-4 h-4 rounded-full bg-flame/15 border border-flame/35 flex items-center justify-center shrink-0">
+                        <Check className="w-2.5 h-2.5 text-flame stroke-[3]" />
+                      </span>
+                      <span className="font-sans text-xs text-ink-200 leading-tight">
+                        {feat}
+                      </span>
+                    </div>
                   ))}
-                </ul>
+                </div>
               </div>
 
-              {/* Action Button */}
+              {/* Full-width Fiery Orange CTA Button */}
               <a
                 href="#contact"
                 onClick={() => onSelectService && onSelectService(service.title)}
-                className="w-full py-2.5 px-4 rounded-xl glass-panel text-xs font-display font-semibold text-center text-sand-200 hover:text-white border border-ocean hover:border-accent hover:bg-white/5 transition-all flex items-center justify-center gap-1.5 group/btn"
+                className="btn-flame w-full py-3 rounded-lg text-[11px] flex items-center justify-center gap-2"
               >
-                Inquire For This Service
-                <ArrowRight className="w-3.5 h-3.5 text-accent group-hover/btn:translate-x-1 transition-transform" />
+                Start A Project
+                <ArrowRight className="w-3.5 h-3.5" />
               </a>
-
             </div>
           ))}
         </div>
-
       </div>
     </section>
   );
