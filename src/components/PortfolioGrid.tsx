@@ -103,7 +103,7 @@ export const PortfolioGrid: React.FC<PortfolioGridProps> = ({ onSelectProject })
             <span className="block text-flame-gradient">Videos</span>
           </h2>
           <p className="font-sans text-xs sm:text-sm text-ink-400 leading-relaxed">
-            All {PROJECTS.length} videos organized into separate category sections — click any card to watch.
+            Click any card to watch.
           </p>
         </div>
 
