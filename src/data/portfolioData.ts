@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
   bio: "Hi, I'm Pervez Mosaraf. I specialize in crafting high-impact SaaS product animations, cinematic YouTube video edits, viral 9:16 reels, and next-generation AI video productions that captivate audiences and drive conversions.",
   location: "Dhaka, Bangladesh / Worldwide Remote",
   availability: "Available for New Projects & Monthly Retainers",
-  yearsExperience: "5+ Years",
+  yearsExperience: "3.5+ Years",
   stats: {
     totalViews: "15M+",
     projectsCompleted: "190+",
